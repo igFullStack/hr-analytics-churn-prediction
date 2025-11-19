@@ -1,0 +1,34 @@
+# Virtual Environment
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data
+data/raw/
+# data/raw/
+
+# Models
+models/
+reports/
+
+# Jupyter Notebooks (если будут)
+.ipynb_checkpoints
+
+# Environment
+.env
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
